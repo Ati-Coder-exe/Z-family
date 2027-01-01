@@ -1,0 +1,6 @@
+{
+  "name": "Z Family",
+  "description": "A cozy lavender place to keep and watch your own videos, just for you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
